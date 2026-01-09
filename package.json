@@ -92,7 +92,7 @@
   "dependencies": {
     "@iarna/toml": "^2.2.5",
     "@types/jest-cli": "^24.3.0",
-    "fp-ts": "^2.11.5",
+    "fp-ts": "^2.16.11",
     "htmlparser2": "^7.2.0",
     "lodash": "^4.17.21",
     "remove": "^0.1.5",
